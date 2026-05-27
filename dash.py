@@ -3,7 +3,6 @@
 
 import os
 import sys
-import curses
 import shutil
 from pathlib import Path
 
